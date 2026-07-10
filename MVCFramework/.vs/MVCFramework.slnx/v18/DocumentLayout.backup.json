@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\controllers\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\controllers\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\dataobjects\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\dataobjects\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\views\\userview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\views\\userview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\models\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\views\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\views\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|c:\\users\\leand\\desktop\\certificacion ec0160\\mvcframework\\mvcframework\\mvcframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DADF3831-7513-2191-D048-BA0F205AE8AB}|MVCFramework\\MVCFramework.csproj|solutionrelative:mvcframework\\mvcframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Models\\UserModel.cs",
+              "RelativeToolTip": "MVCFramework\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T18:28:08.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Models\\Model.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\Models\\Model.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Models\\Model.cs",
+              "RelativeToolTip": "MVCFramework\\Models\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T17:40:47.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "View.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Views\\View.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\Views\\View.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Views\\View.cs",
+              "RelativeToolTip": "MVCFramework\\Views\\View.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T17:47:39.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserView.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Views\\UserView.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\Views\\UserView.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Views\\UserView.cs",
+              "RelativeToolTip": "MVCFramework\\Views\\UserView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T18:35:48.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\DataObjects\\User.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\DataObjects\\User.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\DataObjects\\User.cs",
+              "RelativeToolTip": "MVCFramework\\DataObjects\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T18:17:32.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Controllers\\Controller.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\Controllers\\Controller.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Controllers\\Controller.cs",
+              "RelativeToolTip": "MVCFramework\\Controllers\\Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T18:10:38.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MVCFramework\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T18:48:47.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Program.cs",
+              "RelativeDocumentMoniker": "MVCFramework\\Program.cs",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\Program.cs*",
+              "RelativeToolTip": "MVCFramework\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T17:35:13.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MVCFramework.csproj",
+              "DocumentMoniker": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\MVCFramework.csproj",
+              "RelativeDocumentMoniker": "MVCFramework\\MVCFramework.csproj",
+              "ToolTip": "C:\\Users\\leand\\Desktop\\Certificacion EC0160\\MVCFramework\\MVCFramework\\MVCFramework.csproj",
+              "RelativeToolTip": "MVCFramework\\MVCFramework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-06T17:36:15.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\bin\Debug\net10.0\MVCFramework.exe
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\bin\Debug\net10.0\MVCFramework.deps.json
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\bin\Debug\net10.0\MVCFramework.runtimeconfig.json
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\bin\Debug\net10.0\MVCFramework.dll
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\bin\Debug\net10.0\MVCFramework.pdb
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\MVCFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\MVCFramework.AssemblyInfoInputs.cache
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\MVCFramework.AssemblyInfo.cs
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\MVCFramework.csproj.CoreCompileInputs.cache
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\MVCFramework.dll
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\refint\MVCFramework.dll
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\MVCFramework.pdb
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\MVCFramework.genruntimeconfig.cache
+C:\Users\leand\Desktop\Certificacion EC0160\MVCFramework\MVCFramework\obj\Debug\net10.0\ref\MVCFramework.dll
